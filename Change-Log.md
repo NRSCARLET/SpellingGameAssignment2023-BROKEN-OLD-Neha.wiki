@@ -1,0 +1,1 @@
+Change 1 - 03/08/2023: Adding two buttons on the menu screen to make the code more linear and user friendly - Register and Login. Allows new users to register, allows previous users to log in.
